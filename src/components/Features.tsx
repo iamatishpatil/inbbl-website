@@ -1,115 +1,116 @@
 import React from 'react';
-import { Users, MessageSquare, Film, MapPin, Sparkles, HeartHandshake } from 'lucide-react';
-import { InbblLogo } from './InbblLogo';
+import { ArrowRight, Users, HeartHandshake, CalendarPlus, CalendarCheck } from 'lucide-react';
 
 export const Features: React.FC = () => {
-  const pillars = [
+  const cards = [
     {
-      title: 'CONNECT',
-      subtitle: 'Find Your Vibe',
-      desc: 'Tap to connect with real people who speak your language and understand where you are coming from. No awkward cold intros.',
+      title: 'Connect',
+      tag: '01',
+      desc: 'Meet genuine people nearby who share your vibe, language, and interests without awkward cold intros.',
+      cta: 'Find your vibe',
+      image: '/assets/inbble-feature-connect.jpg',
+      alt: 'Connect with verified people nearby on Inbble',
       icon: Users,
-      color: 'text-inbbl-purple',
-      bg: 'bg-inbbl-purple/10'
     },
     {
-      title: 'CHAT',
-      subtitle: 'Private & Direct',
-      desc: 'Confidential 1-on-1 messaging with full privacy. Fast, secure, and personal text conversations.',
-      icon: MessageSquare,
-      color: 'text-inbbl-cyan',
-      bg: 'bg-inbbl-cyan/10'
+      title: 'Make Friends',
+      tag: '02',
+      desc: 'Turn conversations, chats, and shared moments into real, lasting friendships across your city.',
+      cta: 'Grow your circle',
+      image: '/assets/inbble-feature-friends.jpg',
+      alt: 'Make lasting friendships on Inbble',
+      icon: HeartHandshake,
     },
     {
-      title: 'SNEAKS',
-      subtitle: 'Real Video Moments',
-      desc: 'Watch and create authentic short videos and daily stories. Unfiltered, real moments from people around you.',
-      icon: Film,
-      color: 'text-inbbl-emerald',
-      bg: 'bg-inbbl-emerald/10'
+      title: 'Host Event',
+      tag: '03',
+      desc: 'Plan coffee meetups, game nights, weekend walks, or hobby hangouts in seconds and invite your circle.',
+      cta: 'Start a meetup',
+      image: '/assets/inbble-feature-host.jpg',
+      alt: 'Host local meetups and hangouts on Inbble',
+      icon: CalendarPlus,
     },
     {
-      title: 'MAP',
-      subtitle: 'Same World. Closer.',
-      desc: 'Discover active friends nearby or connect with peers from your home city who share your cultural context.',
-      icon: MapPin,
-      color: 'text-inbbl-amber',
-      bg: 'bg-inbbl-amber/10'
+      title: 'Join Event',
+      tag: '04',
+      desc: 'Discover local events happening around you, RSVP in one tap, and turn online connections into offline memories.',
+      cta: 'Explore events',
+      image: '/assets/inbble-feature-join.jpg',
+      alt: 'Join nearby events and map hangouts on Inbble',
+      icon: CalendarCheck,
     },
-    {
-      title: 'POST',
-      subtitle: 'Moments & Updates',
-      desc: 'Share photos, status updates, thoughts, and reflections with the community. Connect through genuine life updates.',
-      icon: Sparkles,
-      color: 'text-inbbl-rose',
-      bg: 'bg-inbbl-rose/10'
-    }
   ];
 
   return (
-    <section id="features" className="py-24 bg-stone-50 border-y border-stone-200">
-      <div className="max-w-5xl mx-auto px-6">
+    <section id="features" className="scroll-mt-20 py-12 sm:py-16 lg:py-20 bg-white">
+      <div className="max-w-[1440px] mx-auto px-4 sm:px-10 lg:px-16">
         
         {/* Section Header */}
-        <div className="text-center max-w-xl mx-auto mb-16">
-          <span className="px-3.5 py-1.5 bg-stone-200 text-stone-900 rounded-full text-xs font-bold uppercase tracking-wider">
-            The INBBL Experience
+        <div className="max-w-2xl mb-10 sm:mb-14 text-center lg:text-left mx-auto lg:mx-0">
+          <span className="inline-block text-black text-xs font-extrabold uppercase tracking-widest">
+            The Inbble Experience
           </span>
-          <h2 className="text-3xl sm:text-5xl font-extrabold text-black mt-3 tracking-tight">
+          <h2 className="text-[2rem] sm:text-5xl font-extrabold text-inbbl-ink mt-3 tracking-tight leading-[1.08]">
             Built for genuine connection.
           </h2>
-          <p className="text-sm text-stone-600 mt-3 leading-relaxed">
-            Everything you need to talk, listen, and make real friends - without the vanity metrics, follower counts, or algorithms.
+          <p className="text-sm sm:text-base lg:text-[17px] text-stone-600 mt-3 leading-relaxed font-medium">
+            Connect, make friends, host events, and join gatherings in your city - without the vanity metrics or endless feeds.
           </p>
         </div>
 
-        {/* 5 Pillars + 1 Dolphin Philosophy Card */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {pillars.map((p, idx) => {
-            const Icon = p.icon;
+        {/* 4 Attractive Feature Cards (1-col Mobile, 2x2 Desktop) */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+          {cards.map((card, idx) => {
+            const Icon = card.icon;
             return (
-              <div 
-                key={idx} 
-                className="bg-white p-7 rounded-3xl border border-stone-200 hover:border-black transition-all shadow-sm space-y-4 flex flex-col justify-between"
+              <div
+                key={idx}
+                className="group bg-gradient-to-br from-[#DACFFF] via-[#CDBBFF] to-[#C2ADFF] rounded-[24px] sm:rounded-[30px] p-4 sm:p-5 lg:p-6 flex flex-col ring-1 ring-inset ring-white/50 shadow-[0_12px_32px_rgba(100,70,210,0.08)] hover:shadow-[0_22px_48px_rgba(100,70,210,0.16)] hover:-translate-y-1.5 transition-all duration-300"
               >
-                <div className="space-y-3">
-                  <div className={`w-11 h-11 rounded-2xl ${p.bg} ${p.color} flex items-center justify-center`}>
-                    <Icon className="w-5 h-5" />
+                {/* Full-Bleed Clear Rectangle Photo */}
+                <div className="rounded-[16px] sm:rounded-[20px] overflow-hidden aspect-[16/9] w-full bg-stone-100 shadow-sm ring-1 ring-black/5">
+                  <img
+                    src={card.image}
+                    alt={card.alt}
+                    className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500 ease-out select-none"
+                  />
+                </div>
+
+                {/* Card Body & Left-Aligned Typography */}
+                <div className="pt-5 sm:pt-6 pb-2 sm:pb-3 px-1 sm:px-2 flex-1 flex flex-col justify-between gap-4 sm:gap-5 text-left">
+                  <div className="space-y-2.5">
+                    <div className="flex items-center justify-between gap-3">
+                      <div className="flex items-center gap-3">
+                        <span className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-white/80 text-inbbl-purple flex items-center justify-center shadow-sm shrink-0">
+                          <Icon className="w-4 h-4 sm:w-5 sm:h-5" />
+                        </span>
+                        <h3 className="font-fancy italic text-[28px] sm:text-[32px] lg:text-[36px] font-bold text-inbbl-ink tracking-normal leading-tight">
+                          {card.title}
+                        </h3>
+                      </div>
+                      <span className="font-fancy italic text-sm font-bold text-inbbl-ink/55 tracking-widest">
+                        {card.tag}
+                      </span>
+                    </div>
+
+                    <p className="font-serif text-[17px] sm:text-[18.5px] lg:text-[20px] text-inbbl-ink/90 leading-[1.5] font-semibold">
+                      {card.desc}
+                    </p>
                   </div>
+
                   <div>
-                    <h3 className="font-extrabold text-base text-black tracking-wide">{p.title}</h3>
-                    <p className="text-[11px] font-bold text-stone-400 uppercase tracking-wider mt-0.5">{p.subtitle}</p>
+                    <a
+                      href="#get-app"
+                      className="font-fancy italic inline-flex items-center gap-1.5 text-[15px] sm:text-base font-bold text-inbbl-ink underline underline-offset-4 hover:opacity-75 transition"
+                    >
+                      <span>{card.cta}</span>
+                      <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+                    </a>
                   </div>
-                  <p className="text-xs text-stone-600 leading-relaxed">{p.desc}</p>
                 </div>
               </div>
             );
           })}
-
-          {/* 6th Card: Dolphin Brand Philosophy */}
-          <div className="bg-black text-white p-7 rounded-3xl border border-black shadow-md space-y-4 flex flex-col justify-between">
-            <div className="space-y-3">
-              <div className="flex items-center justify-between">
-                <InbblLogo variant="mark" size="xs" className="w-6 h-8" />
-                <span className="text-[10px] font-bold px-2 py-0.5 bg-stone-800 text-stone-300 rounded-full uppercase tracking-wider">
-                  Brand Meaning
-                </span>
-              </div>
-              <div>
-                <h3 className="font-extrabold text-base text-white">Why a Dolphin?</h3>
-                <p className="text-[11px] font-bold text-inbbl-purple uppercase tracking-wider mt-0.5">
-                  Social • Flow • Friendship
-                </p>
-              </div>
-              <p className="text-xs text-stone-300 leading-relaxed">
-                In nature, dolphins stay playfully connected in vast waters through sound and empathy. That is the heartbeat of INBBL in a noisy world.
-              </p>
-            </div>
-            <div className="pt-2 border-t border-stone-800 flex items-center justify-between text-[11px] font-semibold text-stone-400">
-              <span>You • Bubble • Dolphin</span>
-              <span className="text-inbbl-emerald">100% Free</span>
-            </div>
-          </div>
         </div>
 
       </div>

@@ -23,7 +23,7 @@ export const PrivacyPolicy: React.FC<PrivacyPolicyProps> = ({ onBack, onOpenTerm
           
           <div className="flex items-center gap-2">
             <InbblLogo variant="mark" size="xs" className="w-6 h-7" />
-            <span className="font-extrabold text-black text-sm">INBBL</span>
+            <span className="font-display font-bold text-black text-base">Inbble</span>
           </div>
         </div>
       </header>
@@ -41,7 +41,7 @@ export const PrivacyPolicy: React.FC<PrivacyPolicyProps> = ({ onBack, onOpenTerm
             Privacy Policy
           </h1>
           <p className="text-sm text-stone-500 font-medium">
-            Friend Universe • INBBL (India Bubble) Platform
+            Friend Universe • Inbble (India Bubble) Platform
           </p>
         </div>
 
@@ -51,7 +51,7 @@ export const PrivacyPolicy: React.FC<PrivacyPolicyProps> = ({ onBack, onOpenTerm
             1. Who we are and what this covers
           </h2>
           <p className="text-sm text-stone-700 leading-relaxed">
-            This Privacy Policy explains what personal data <strong>Friend Universe</strong> ("we", "us") collects when you use the <strong>INBBL (India Bubble)</strong> mobile app on Android and iOS (the "App") and our websites (the "Website"). Together these are the "Platform". "You" means anyone who visits or uses the Platform.
+            This Privacy Policy explains what personal data <strong>Friend Universe</strong> ("we", "us") collects when you use the <strong>Inbble (India Bubble)</strong> mobile app on Android and iOS (the "App") and our websites (the "Website"). Together these are the "Platform". "You" means anyone who visits or uses the Platform.
           </p>
           <p className="text-sm text-stone-700 leading-relaxed">
             We are the <strong>Data Fiduciary</strong> for your personal data under India's <strong>Digital Personal Data Protection Act, 2023 ("DPDP Act")</strong> and the <strong>Information Technology Act, 2000</strong> and its rules. This policy is our notice to you under those laws. It should be read with our{' '}
@@ -73,7 +73,7 @@ export const PrivacyPolicy: React.FC<PrivacyPolicyProps> = ({ onBack, onOpenTerm
             <ul className="list-disc pl-5 space-y-2 text-xs text-stone-600 leading-relaxed font-medium">
               <li>We collect the information needed to operate your account and profile, let you create and share posts, stories and Sneaks (short videos), provide chat functionality and the Map feature when you grant location permission, and keep the Platform safe.</li>
               <li>We do not sell your personal data.</li>
-              <li><strong>INBBL is a free social app.</strong> We do not charge users for using the App and do not process in-app purchases, wallet balances or user-to-user money transactions.</li>
+              <li><strong>Inbble is a free social app.</strong> We do not charge users for using the App and do not process in-app purchases, wallet balances or user-to-user money transactions.</li>
               <li>Optional analytics, session replay, personalisation and marketing require separate consent where applicable. You can withdraw that consent at any time.</li>
               <li>You can request account deletion through the App or by contacting us. Data is deleted or retained in line with the periods and legal requirements described in section 6.</li>
               <li>Questions or complaints can be sent to our Grievance Officer (section 11).</li>
@@ -401,7 +401,7 @@ export const PrivacyPolicy: React.FC<PrivacyPolicyProps> = ({ onBack, onOpenTerm
               <div>
                 <p className="text-xs font-bold text-stone-400 uppercase tracking-widest">Grievance Officer</p>
                 <h3 className="text-lg font-extrabold text-white">Shrikan Patel</h3>
-                <p className="text-xs text-stone-400">Friend Universe (INBBL Platform)</p>
+                <p className="text-xs text-stone-400">Friend Universe (Inbble Platform)</p>
               </div>
             </div>
 
@@ -436,7 +436,7 @@ export const PrivacyPolicy: React.FC<PrivacyPolicyProps> = ({ onBack, onOpenTerm
               className="bg-black hover:bg-stone-800 text-white font-extrabold text-xs px-6 py-3 rounded-full transition shadow-md inline-flex items-center gap-2 cursor-pointer"
             >
               <ArrowLeft className="w-4 h-4" />
-              <span>Back to INBBL Home</span>
+              <span>Back to Inbble Home</span>
             </button>
             <button 
               onClick={onOpenTerms}

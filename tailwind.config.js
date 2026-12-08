@@ -8,16 +8,17 @@ export default {
     extend: {
       fontFamily: {
         sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+        display: ['"Fredoka"', '"Plus Jakarta Sans"', 'sans-serif'],
+        fancy: ['"Playfair Display"', 'Georgia', 'serif'],
+        serif: ['"Cormorant Garamond"', '"Playfair Display"', 'Georgia', 'serif'],
       },
       colors: {
         black: '#0A0A0C',
         inbbl: {
-          purple: '#7C3AED',
-          deep: '#6D28D9',
+          purple: '#7850EC',
           light: '#EDE9FE',
+          ink: '#26252E',
           cyan: '#06B6D4',
-          rose: '#F43F5E',
-          amber: '#F59E0B',
           emerald: '#10B981',
         }
       }
