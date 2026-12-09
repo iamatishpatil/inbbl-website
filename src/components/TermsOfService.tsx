@@ -200,7 +200,7 @@ export const TermsOfService: React.FC<TermsOfServiceProps> = ({ onBack, onOpenPr
           <div className="bg-black text-white p-6 sm:p-8 rounded-3xl space-y-4 max-w-md shadow-xl">
             <div>
               <p className="text-[11px] font-bold text-stone-400 uppercase tracking-widest">Designated Official</p>
-              <h3 className="text-xl font-extrabold text-white mt-0.5">Shrikan Patel</h3>
+              <h3 className="text-xl font-extrabold text-white mt-0.5">Shrikant Patel</h3>
               <p className="text-xs text-stone-400">Grievance Officer • Friend Universe (Inbbl Platform)</p>
             </div>
             

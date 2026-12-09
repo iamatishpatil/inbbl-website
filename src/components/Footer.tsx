@@ -74,7 +74,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenTerms }) =>
             >
               <Play className="w-6 h-6 fill-white shrink-0" />
               <div className="text-left leading-tight">
-                <span className="block text-[10px] font-semibold uppercase tracking-wider text-stone-300">
+                <span className="block text-[10px] font-semibold tracking-wide text-stone-300">
                   Download Now on
                 </span>
                 <span className="block text-base font-extrabold tracking-tight">
@@ -90,7 +90,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenTerms }) =>
               onClick={(e) => handleStoreClick(e, 'Apple App Store', APP_STORE_URL)}
               className="w-full max-w-[260px] sm:max-w-none sm:w-auto sm:min-w-[215px] bg-inbbl-ink hover:bg-black text-white px-5 sm:px-6 py-3 sm:py-3.5 rounded-2xl inline-flex items-center justify-center sm:justify-start gap-3.5 transition shadow-md hover:-translate-y-0.5 cursor-pointer"
             >
-              <Apple className="w-7 h-7 fill-white shrink-0" />
+              <Apple className="w-6 h-6 fill-white shrink-0" />
               <div className="text-left leading-tight">
                 <span className="block text-[10px] font-semibold tracking-wide text-stone-300">
                   Download Now on

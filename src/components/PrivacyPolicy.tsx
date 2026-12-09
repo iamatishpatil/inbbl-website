@@ -400,7 +400,7 @@ export const PrivacyPolicy: React.FC<PrivacyPolicyProps> = ({ onBack, onOpenTerm
               </div>
               <div>
                 <p className="text-xs font-bold text-stone-400 uppercase tracking-widest">Grievance Officer</p>
-                <h3 className="text-lg font-extrabold text-white">Shrikan Patel</h3>
+                <h3 className="text-lg font-extrabold text-white">Shrikant Patel</h3>
                 <p className="text-xs text-stone-400">Friend Universe (Inbbl Platform)</p>
               </div>
             </div>
