@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { Apple, Play, Sparkles, X } from 'lucide-react';
+import { Apple, Play, Sparkles, X, Mail, Phone, Copy, Check, ExternalLink } from 'lucide-react';
 import { InbblLogo } from './InbblLogo';
 
 interface FooterProps {
@@ -9,13 +9,25 @@ interface FooterProps {
 
 export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenTerms }) => {
   const [storeNotice, setStoreNotice] = useState<string | null>(null);
+  const [contactOpen, setContactOpen] = useState(false);
+  const [copiedField, setCopiedField] = useState<'email' | 'phone' | null>(null);
   const timerRef = useRef<number | null>(null);
 
   const APP_STORE_URL = import.meta.env.VITE_APP_STORE_URL || '';
   const PLAY_STORE_URL = import.meta.env.VITE_PLAY_STORE_URL || '';
 
+  const CONTACT_EMAIL = 'Shrikant@frienduniverse.in';
+  const CONTACT_PHONE = '+91 8087763470';
+
   useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setContactOpen(false);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
     return () => {
+      window.removeEventListener('keydown', onKeyDown);
       if (timerRef.current) {
         window.clearTimeout(timerRef.current);
       }
@@ -34,6 +46,16 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenTerms }) =>
     if (!url) {
       e.preventDefault();
       showComingSoon(storeName);
+    }
+  };
+
+  const handleCopy = async (value: string, field: 'email' | 'phone') => {
+    try {
+      await navigator.clipboard.writeText(value);
+      setCopiedField(field);
+      window.setTimeout(() => setCopiedField(null), 2000);
+    } catch {
+      // Clipboard fallback skipped if browser restricts clipboard
     }
   };
 
@@ -173,7 +195,13 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenTerms }) =>
               >
                 Privacy Policy
               </a>
-              <a href="mailto:Shrikant@frienduniverse.in" className="hover:text-black transition">Contact</a>
+              <button
+                type="button"
+                onClick={() => setContactOpen(true)}
+                className="hover:text-black transition cursor-pointer font-semibold"
+              >
+                Contact
+              </button>
             </div>
           </div>
 
@@ -216,6 +244,137 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenTerms }) =>
           </div>
         </div>
       </footer>
+
+      {/* Interactive Contact Modal (Works on every device & browser) */}
+      {contactOpen && (
+        <div
+          className="fixed inset-0 z-50 bg-black/50 backdrop-blur-sm flex items-center justify-center p-4"
+          onClick={() => setContactOpen(false)}
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="contact-modal-title"
+        >
+          <div
+            className="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-stone-200 space-y-5 relative text-left"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              type="button"
+              onClick={() => setContactOpen(false)}
+              aria-label="Close contact dialog"
+              className="absolute top-5 right-5 w-8 h-8 rounded-full bg-stone-100 hover:bg-stone-200 flex items-center justify-center text-stone-600 transition cursor-pointer"
+            >
+              <X className="w-4 h-4" />
+            </button>
+
+            <div className="space-y-1.5 pr-8">
+              <span className="inline-block text-[11px] font-bold uppercase tracking-widest text-inbbl-purple">
+                Contact Inbbl
+              </span>
+              <h3 id="contact-modal-title" className="text-2xl font-extrabold text-inbbl-ink">
+                Friends Universe
+              </h3>
+              <p className="text-xs text-stone-500 font-medium">
+                Reach out to Shrikant Patel for support, feedback, or legal inquiries.
+              </p>
+            </div>
+
+            <div className="space-y-3">
+              {/* Email Card */}
+              <div className="p-3.5 rounded-2xl bg-stone-50 border border-stone-200 flex items-center justify-between gap-3">
+                <div className="flex items-center gap-3 min-w-0">
+                  <span className="w-9 h-9 rounded-xl bg-inbbl-light text-inbbl-purple flex items-center justify-center shrink-0">
+                    <Mail className="w-4 h-4" />
+                  </span>
+                  <div className="min-w-0">
+                    <p className="text-[10px] font-bold uppercase tracking-wider text-stone-400">Email</p>
+                    <a
+                      href={`mailto:${CONTACT_EMAIL}`}
+                      className="text-xs sm:text-sm font-bold text-inbbl-ink hover:text-inbbl-purple truncate block"
+                    >
+                      {CONTACT_EMAIL}
+                    </a>
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => handleCopy(CONTACT_EMAIL, 'email')}
+                  aria-label="Copy email address"
+                  className="shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-white border border-stone-200 hover:border-inbbl-ink text-[11px] font-bold text-inbbl-ink transition cursor-pointer"
+                >
+                  {copiedField === 'email' ? (
+                    <>
+                      <Check className="w-3.5 h-3.5 text-inbbl-emerald" />
+                      <span>Copied</span>
+                    </>
+                  ) : (
+                    <>
+                      <Copy className="w-3.5 h-3.5" />
+                      <span>Copy</span>
+                    </>
+                  )}
+                </button>
+              </div>
+
+              {/* Phone Card */}
+              <div className="p-3.5 rounded-2xl bg-stone-50 border border-stone-200 flex items-center justify-between gap-3">
+                <div className="flex items-center gap-3 min-w-0">
+                  <span className="w-9 h-9 rounded-xl bg-inbbl-light text-inbbl-purple flex items-center justify-center shrink-0">
+                    <Phone className="w-4 h-4" />
+                  </span>
+                  <div className="min-w-0">
+                    <p className="text-[10px] font-bold uppercase tracking-wider text-stone-400">Phone</p>
+                    <a
+                      href="tel:+918087763470"
+                      className="text-xs sm:text-sm font-bold text-inbbl-ink hover:text-inbbl-purple truncate block"
+                    >
+                      {CONTACT_PHONE}
+                    </a>
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => handleCopy(CONTACT_PHONE, 'phone')}
+                  aria-label="Copy phone number"
+                  className="shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-white border border-stone-200 hover:border-inbbl-ink text-[11px] font-bold text-inbbl-ink transition cursor-pointer"
+                >
+                  {copiedField === 'phone' ? (
+                    <>
+                      <Check className="w-3.5 h-3.5 text-inbbl-emerald" />
+                      <span>Copied</span>
+                    </>
+                  ) : (
+                    <>
+                      <Copy className="w-3.5 h-3.5" />
+                      <span>Copy</span>
+                    </>
+                  )}
+                </button>
+              </div>
+            </div>
+
+            {/* Direct Action Buttons */}
+            <div className="grid grid-cols-2 gap-2.5 pt-1">
+              <a
+                href={`mailto:${CONTACT_EMAIL}`}
+                className="inline-flex items-center justify-center gap-2 bg-inbbl-ink hover:bg-black text-white text-xs font-bold px-4 py-3 rounded-full transition"
+              >
+                <Mail className="w-3.5 h-3.5" />
+                <span>Mail App</span>
+              </a>
+              <a
+                href={`https://mail.google.com/mail/?view=cm&to=${encodeURIComponent(CONTACT_EMAIL)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 bg-[#CDBBFF] hover:bg-[#BFA8FF] text-inbbl-ink text-xs font-bold px-4 py-3 rounded-full transition"
+              >
+                <span>Open Gmail</span>
+                <ExternalLink className="w-3.5 h-3.5" />
+              </a>
+            </div>
+          </div>
+        </div>
+      )}
     </>
   );
 };
