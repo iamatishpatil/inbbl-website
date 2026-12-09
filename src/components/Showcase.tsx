@@ -55,8 +55,8 @@ export const Showcase: React.FC = () => {
   const cards = [
     {
       id: 'card1' as const,
-      src: '/assets/inbble-card-1.jpg',
-      alt: 'Outdoors meetup on Inbble',
+      src: '/assets/inbbl-card-1.jpg',
+      alt: 'Outdoors meetup on Inbbl',
       styles: {
         default: { left: '0%', zIndex: 30, transform: 'translateY(-50%) scale(1)', opacity: 1 },
         card1: { left: '4%', zIndex: 40, transform: 'translateY(-50%) scale(1.03)', opacity: 1 },
@@ -66,8 +66,8 @@ export const Showcase: React.FC = () => {
     },
     {
       id: 'card2' as const,
-      src: '/assets/inbble-card-2.jpg',
-      alt: 'Running club event on Inbble',
+      src: '/assets/inbbl-card-2.jpg',
+      alt: 'Running club event on Inbbl',
       styles: {
         default: { left: '26%', zIndex: 20, transform: 'translateY(-50%) scale(0.84)', opacity: 1 },
         card1: { left: '32%', zIndex: 20, transform: 'translateY(-50%) scale(0.84)', opacity: 0.95 },
@@ -77,8 +77,8 @@ export const Showcase: React.FC = () => {
     },
     {
       id: 'card3' as const,
-      src: '/assets/inbble-card-3.jpg',
-      alt: 'Dog parent meetup on Inbble',
+      src: '/assets/inbbl-card-3.jpg',
+      alt: 'Dog parent meetup on Inbbl',
       styles: {
         default: { left: '46%', zIndex: 10, transform: 'translateY(-50%) scale(0.68)', opacity: 1 },
         card1: { left: '50%', zIndex: 10, transform: 'translateY(-50%) scale(0.72)', opacity: 0.9 },
@@ -89,12 +89,12 @@ export const Showcase: React.FC = () => {
   ];
 
   return (
-    <section id="about" ref={sectionRef} className="scroll-mt-20 py-14 sm:py-20 lg:py-24 bg-white overflow-hidden">
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-10 lg:px-16 grid lg:grid-cols-12 gap-10 sm:gap-12 lg:gap-10 items-center">
+    <section id="about" ref={sectionRef} className="scroll-mt-20 py-12 sm:py-20 lg:py-24 bg-white overflow-hidden">
+      <div className="max-w-[1440px] mx-auto px-4 sm:px-10 lg:px-16 grid lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-10 items-center">
         
         {/* Left Side: Editorial Headline + Subcopy + Pill CTA */}
         <div className="lg:col-span-5 space-y-4 sm:space-y-6 text-center lg:text-left">
-          <h2 className="text-[2rem] sm:text-5xl lg:text-[62px] xl:text-[68px] font-extrabold text-inbbl-ink leading-[1.06] sm:leading-[1.03] tracking-tight max-w-md sm:max-w-lg mx-auto lg:mx-0">
+          <h2 className="text-[1.75rem] sm:text-5xl lg:text-[62px] xl:text-[68px] font-extrabold text-inbbl-ink leading-[1.08] sm:leading-[1.03] tracking-tight max-w-md sm:max-w-lg mx-auto lg:mx-0">
             We exist to turn strangers into real friends.
           </h2>
           <p className="text-sm sm:text-lg lg:text-[19px] text-stone-600 leading-relaxed max-w-md sm:max-w-lg mx-auto lg:mx-0 font-medium">
@@ -103,16 +103,16 @@ export const Showcase: React.FC = () => {
           <div className="pt-1 sm:pt-2">
             <a
               href="#get-app"
-              className="inline-flex items-center justify-center bg-inbbl-ink hover:bg-black text-white font-bold text-xs sm:text-base px-7 sm:px-8 py-3.5 sm:py-4 rounded-full transition shadow-sm"
+              className="inline-flex items-center justify-center bg-inbbl-ink hover:bg-black text-white font-bold text-xs sm:text-base px-6 sm:px-8 py-3 sm:py-4 rounded-full transition shadow-sm"
             >
-              Download Inbble
+              Download Inbbl
             </a>
           </div>
         </div>
 
         {/* Right Side: Proportional Animated 3-Card Photo Stack (reveals all 3 on section enter, then settles to default) */}
         <div className="lg:col-span-7 flex items-center justify-center lg:justify-end">
-          <div className="relative w-full max-w-[340px] sm:max-w-[520px] lg:max-w-[660px] aspect-[5/4] sm:aspect-[4/3]">
+          <div className="relative w-full max-w-[300px] sm:max-w-[500px] lg:max-w-[660px] aspect-[5/4] sm:aspect-[4/3]">
             {cards.map((card) => {
               const currentStyle = card.styles[phase];
               return (

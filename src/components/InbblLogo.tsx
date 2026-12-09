@@ -21,8 +21,8 @@ export const InbblLogo: React.FC<InbblLogoProps> = ({
   return (
     <div className={`relative inline-flex items-center justify-center shrink-0 ${markSizes[size]} ${className}`}>
       <img 
-        src="/assets/inbble-logo.png" 
-        alt="Inbble Logo" 
+        src="/assets/inbbl-logo.png" 
+        alt="Inbbl Logo" 
         className="w-full h-full object-contain filter drop-shadow-sm select-none"
       />
     </div>

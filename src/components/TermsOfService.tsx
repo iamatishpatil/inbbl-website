@@ -23,7 +23,7 @@ export const TermsOfService: React.FC<TermsOfServiceProps> = ({ onBack, onOpenPr
           
           <div className="flex items-center gap-2">
             <InbblLogo variant="mark" size="xs" className="w-6 h-7" />
-            <span className="font-display font-bold text-black text-base">Inbble</span>
+            <span className="font-display font-bold text-black text-base">Inbbl</span>
           </div>
         </div>
       </header>
@@ -43,7 +43,7 @@ export const TermsOfService: React.FC<TermsOfServiceProps> = ({ onBack, onOpenPr
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-stone-500 font-medium">
             <span>Company: <strong>Friend Universe</strong></span>
             <span>•</span>
-            <span>Platform: <strong>Inbble (India Bubble)</strong></span>
+            <span>Platform: <strong>Inbbl (India Bubble)</strong></span>
             <span>•</span>
             <span>Effective Date: <strong>November 6, 2026</strong></span>
           </div>
@@ -55,7 +55,7 @@ export const TermsOfService: React.FC<TermsOfServiceProps> = ({ onBack, onOpenPr
             1. Acceptance of Terms
           </h2>
           <p className="text-sm text-stone-700 leading-relaxed">
-            By accessing, downloading, or using the <strong>Inbble (India Bubble)</strong> mobile application (Android/iOS) or associated websites (collectively, the "Platform"), you agree to be bound by these Terms of Service ("Terms") and our{' '}
+            By accessing, downloading, or using the <strong>Inbbl (India Bubble)</strong> mobile application (Android/iOS) or associated websites (collectively, the "Platform"), you agree to be bound by these Terms of Service ("Terms") and our{' '}
             <button 
               onClick={onOpenPrivacy} 
               className="text-inbbl-purple font-bold underline hover:text-black transition cursor-pointer"
@@ -107,14 +107,14 @@ export const TermsOfService: React.FC<TermsOfServiceProps> = ({ onBack, onOpenPr
             4. Platform Services & Free Usage
           </h2>
           <p className="text-sm text-stone-700 leading-relaxed">
-            <strong>Core Features:</strong> Inbble provides free social networking features, including profile creation, posting text/media, sharing Stories and Sneaks (short videos), messaging/chat, and an opt-in Map feature.
+            <strong>Core Features:</strong> Inbbl provides free social networking features, including profile creation, posting text/media, sharing Stories and Sneaks (short videos), messaging/chat, and an opt-in Map feature.
           </p>
           <div className="bg-emerald-50 border border-emerald-200 p-5 rounded-2xl space-y-1.5">
             <p className="text-xs font-bold text-emerald-900 uppercase tracking-wider">
               100% Free Consumer Social App
             </p>
             <p className="text-xs text-emerald-800 leading-relaxed font-medium">
-              <strong>No Fees or Purchases:</strong> Inbble is a free social application. We do not charge fees, process in-app purchases, maintain wallet balances, or process user-to-user monetary transactions.
+              <strong>No Fees or Purchases:</strong> Inbbl is a free social application. We do not charge fees, process in-app purchases, maintain wallet balances, or process user-to-user monetary transactions.
             </p>
           </div>
         </section>
@@ -201,7 +201,7 @@ export const TermsOfService: React.FC<TermsOfServiceProps> = ({ onBack, onOpenPr
             <div>
               <p className="text-[11px] font-bold text-stone-400 uppercase tracking-widest">Designated Official</p>
               <h3 className="text-xl font-extrabold text-white mt-0.5">Shrikan Patel</h3>
-              <p className="text-xs text-stone-400">Grievance Officer • Friend Universe (Inbble Platform)</p>
+              <p className="text-xs text-stone-400">Grievance Officer • Friend Universe (Inbbl Platform)</p>
             </div>
             
             <div className="pt-3 border-t border-stone-800 space-y-2 text-xs">
@@ -230,7 +230,7 @@ export const TermsOfService: React.FC<TermsOfServiceProps> = ({ onBack, onOpenPr
               onClick={onBack}
               className="bg-black hover:bg-stone-800 text-white text-xs font-bold px-6 py-3 rounded-full transition cursor-pointer"
             >
-              Return to Inbble Home
+              Return to Inbbl Home
             </button>
             <button 
               onClick={onOpenPrivacy}
