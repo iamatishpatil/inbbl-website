@@ -16,7 +16,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenTerms }) =>
   const APP_STORE_URL = import.meta.env.VITE_APP_STORE_URL || '';
   const PLAY_STORE_URL = import.meta.env.VITE_PLAY_STORE_URL || '';
 
-  const CONTACT_EMAIL = 'Shrikant@frienduniverse.in';
+  const CONTACT_EMAIL = 'inbbl@friendsuniverse.in';
   const CONTACT_PHONE = '+91 8087763470';
 
   useEffect(() => {
@@ -269,13 +269,13 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenTerms }) =>
 
             <div className="space-y-1.5 pr-8">
               <span className="inline-block text-[11px] font-bold uppercase tracking-widest text-inbbl-purple">
-                Contact Inbbl
+                Support & Contact
               </span>
               <h3 id="contact-modal-title" className="text-2xl font-extrabold text-inbbl-ink">
-                Friends Universe
+                Inbbl Support
               </h3>
               <p className="text-xs text-stone-500 font-medium">
-                Reach out to Shrikant Patel for support, feedback, or legal inquiries.
+                Reach out to Friends Universe for app support, feedback, or inquiries.
               </p>
             </div>
 
