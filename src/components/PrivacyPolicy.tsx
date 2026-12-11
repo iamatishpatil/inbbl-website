@@ -408,8 +408,8 @@ export const PrivacyPolicy: React.FC<PrivacyPolicyProps> = ({ onBack, onOpenTerm
             <div className="pt-2 border-t border-stone-800 space-y-2.5 text-xs">
               <div className="flex items-center gap-3">
                 <Mail className="w-4 h-4 text-inbbl-cyan shrink-0" />
-                <a href="mailto:Shrikant@frienduniverse.in" className="text-stone-300 hover:text-white transition font-medium">
-                  Shrikant@frienduniverse.in
+                <a href="mailto:shrikant@friendsuniverse.in" className="text-stone-300 hover:text-white transition font-medium">
+                  shrikant@friendsuniverse.in
                 </a>
               </div>
               <div className="flex items-center gap-3">

@@ -207,7 +207,7 @@ export const TermsOfService: React.FC<TermsOfServiceProps> = ({ onBack, onOpenPr
             <div className="pt-3 border-t border-stone-800 space-y-2 text-xs">
               <div className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-inbbl-purple shrink-0" />
-                <span>Email: <a href="mailto:Shrikant@frienduniverse.in" className="text-white hover:text-inbbl-purple underline font-semibold transition">Shrikant@frienduniverse.in</a></span>
+                <span>Email: <a href="mailto:shrikant@friendsuniverse.in" className="text-white hover:text-inbbl-purple underline font-semibold transition">shrikant@friendsuniverse.in</a></span>
               </div>
               <div className="flex items-center gap-2.5">
                 <Phone className="w-4 h-4 text-inbbl-purple shrink-0" />
